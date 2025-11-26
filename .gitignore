@@ -1,0 +1,8 @@
+frontend/.env
+backend/.env
+frontend/node_modules/
+__pycache__/
+backend/venv/
+frontend/.bolt/
+frontend/.vite/
+backend/.DS_Store

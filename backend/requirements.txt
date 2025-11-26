@@ -1,0 +1,11 @@
+redisvl
+sentence-transformers
+langchain-openai
+pandas
+langchain
+langchain_huggingface
+langchain-qdrant
+fastapi
+uvicorn
+langchain_community
+python-multipart
